@@ -2,4 +2,16 @@
     <string name="app_name">FAD</string>
     <string name="titulo_formulario">Nuevo libro</string>
     <string name="titulo_detalle">Detalle del libro</string>
+    <string name="error_obligatorio">Error obligatorio</string>
+    <string name="malo">Malo</string>
+    <string name="excelente">Excelente</string>
+    <string name="bueno">Bueno</string>
+    <string name="pelicula_guardada">Pelicula guardada</string>
+    <string name="director">Director</string>
+    <string name="genero">Genero</string>
+    <string name="valoracion">Valoración</string>
+    <string name="ya_lo_he_visto">Ya lo he visto</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="guardar">Guardar</string>
+    <string name="titulo">Título</string>
 </resources>
