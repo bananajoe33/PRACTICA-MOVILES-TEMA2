@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/accion_borrar_todos"
+        android:title="@string/borrar_todos" />
+
+    <item
+        android:id="@+id/accion_acerca_de"
+        android:title="@string/acerca_de" />
+
+</menu>

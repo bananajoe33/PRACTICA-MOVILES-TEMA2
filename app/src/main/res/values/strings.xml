@@ -14,4 +14,11 @@
     <string name="cancelar">Cancelar</string>
     <string name="guardar">Guardar</string>
     <string name="titulo">Título</string>
+    <string name="borrar_todos">Borrar todos</string>
+    <string name="acerca_de">Acerca de...</string>
+    <string name="lista_vacia">Lista vacía</string>
+    <string name="confirmar_borrar_todos">¿Seguro que quieres borrar todos?</string>
+    <string name="aceptar">Aceptar</string>
+    <string name="peliculas_eliminadas">Películas eliminadas</string>
+    <string name="informacion_app">Información</string>
 </resources>
