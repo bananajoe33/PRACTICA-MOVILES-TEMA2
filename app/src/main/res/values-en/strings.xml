@@ -33,4 +33,6 @@
     <string name="borrar_pelicula">Delete film</string>
     <string name="confirmar_borrar_pelicula">Are you sure you want to delete \"%1$s\"?</string>
     <string name="pelicula_borrada">Film deleted</string>
+    <string name="lista_vacia_texto">You have no films in your collection</string>
+    <string name="anadir_pelicula">Add film</string>
 </resources>

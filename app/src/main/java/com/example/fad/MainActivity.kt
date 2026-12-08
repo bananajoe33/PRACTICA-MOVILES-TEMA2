@@ -7,8 +7,10 @@ import android.view.Menu
 import android.view.MenuItem
 import android.view.View
 import android.widget.Toast
+import androidx.core.view.ViewCompat
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AlertDialog
+import androidx.core.view.WindowInsetsCompat
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.example.fad.databinding.ActivityMainBinding
@@ -25,7 +27,12 @@ class MainActivity : AppCompatActivity() {
 
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
-        setSupportActionBar(binding.toolbar)
+
+        ViewCompat.setOnApplyWindowInsetsListener(binding.root) { v, insets ->
+            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
+            insets
+        }
 
         configurarRecyclerView()
         configurarBotonAnadir()
@@ -61,7 +68,7 @@ class MainActivity : AppCompatActivity() {
         adapter = PeliculaAdapter(Videoclub.peliculas) { pelicula ->
 
             val intent = Intent(this, DetalleActivity::class.java)
-            intent.putExtra("id_pelicula", pelicula.id)
+            intent.putExtra(DetalleActivity.EXTRA_ID, pelicula.id)
             startActivity(intent)
 
         }
