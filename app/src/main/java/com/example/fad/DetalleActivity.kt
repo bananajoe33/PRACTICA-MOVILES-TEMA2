@@ -47,7 +47,7 @@ class DetalleActivity : AppCompatActivity() {
         binding.detalleDirector.text = "Director: ${pelicula.director}"
         binding.detalleGenero.text = "Género: ${pelicula.genero}"
         binding.detalleValoracion.text = "Valoración: ${pelicula.valoracion}"
-        binding.detalleVisto.text = if (pelicula.visto) "Estado: Vista" else "Estado: Pendiente de ver"
+        binding.detalleVisto.text = if (pelicula.visto) getString(R.string.estado_vista) else getString(R.string.estado_pendiente)
 
         binding.detalleBotonVisto.isEnabled = !pelicula.visto
     }

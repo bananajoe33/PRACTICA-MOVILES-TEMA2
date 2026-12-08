@@ -20,5 +20,10 @@
     <string name="confirmar_borrar_todos">Are you sure?</string>
     <string name="aceptar">Accept</string>
     <string name="peliculas_eliminadas">Movies removed</string>
+    <string name="marcar_vista">Mark as watched</string>
+    <string name="borrar">Delete</string>
+    <string name="cartel_pelicula">Film poster</string>
+    <string name="estado_vista">Status: watched</string>
+    <string name="estado_pendiente">Status: to watch</string>
     <string name="informacion_app">FAD is an App to manage movies developed by Farah, Adrian and Daniel</string>
 </resources>
