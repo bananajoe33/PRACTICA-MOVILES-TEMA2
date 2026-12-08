@@ -134,25 +134,69 @@ También permite marcarla como vista y/o eliminarla.
 | `res/values-night/themes.xml` | Tema oscuro |
 
 ## 6. Pruebas realizadas
+### Caso 1
+- Abrir la aplicación
+  - Se muestran las tres películas iniciales
 
-Los siguientes casos de prueba se utilizarán para comprobar el funcionamiento de la aplicación.
+  ![Pantalla principal](images/Captura%20de%20pantalla%202026-12-08%20170233.png)
 
-**Importante:** completar la columna «Resultado obtenido» después de ejecutar cada prueba en el dispositivo.
+### Caso 2
+- Pulsar una tarjeta de la lista
+  - Se abre el detalle de la película seleccionada
 
-| Nº | Casos | Resultados | Captura |
-|---|---|---|---|
-| 1 | Abrir la aplicación. | Se muestran las tres películas iniciales. | Pendiente |
-| 2 | Pulsar una tarjeta de la lista. | Se abre el detalle de la película seleccionada. | Pendiente |
-| 3 | Añadir una película rellenando todos los campos. | Se guarda, aparece un Toast y vuelve a la lista. | Pendiente |
-| 4 | Intentar guardar el formulario sin título. | Aparece un error en el campo título y se solicita el foco. | Pendiente |
-| 5 | Intentar guardar el formulario sin director. | Aparece un error en el campo director y se solicita el foco. | Pendiente |
-| 6 | Abrir el formulario y pulsar Cancelar. | Se cierra sin añadir ninguna película. | Pendiente |
-| 7 | Marcar una película como vista desde el detalle. | Se actualiza su estado y aparece un aviso. | Pendiente |
-| 8 | Intentar borrar una película y cancelar la confirmación. | La película permanece en la colección. | Pendiente |
-| 9 | Confirmar el borrado de una película. | Se elimina y aparece un Toast. | Pendiente |
-| 10 | Utilizar «Borrar todos» y confirmar. | Se elimina toda la colección y aparece el mensaje de lista vacía. | Pendiente |
-| 11 | Abrir «Acerca de» desde el menú. | Se muestra la información de la aplicación. | Pendiente |
-| 12 | Pulsar Atrás desde el formulario. | Se cierra el formulario sin guardar la película. | Pendiente |
+  ![Detalle](images/detalle.png)
+
+### Caso 3
+- Añadir una película rellenando todos los campos
+  - Se guarda, aparece un Toast y vuelve a la lista
+
+  ![Formulario](images/formulario1.png)
+
+  ![Formulario](images/formulario2.png)
+
+### Caso 4
+- Intentar guardar el formulario sin título
+  - Aparece un error en el campo título
+
+  ![Error de título](images/formularioError1.png)
+
+### Caso 5
+- Intentar guardar el formulario sin director
+  - Aparece un error en el campo director
+
+  ![Error de director](images/formularioError2.png)
+
+### Caso 6
+- Marcar una película como vista desde el detalle
+  - Se actualiza su estado y aparece un aviso
+
+  ![Aviso del detalle](images/detalleAviso.png)
+
+### Caso 7
+- Intentar borrar una película
+  - Aparece un aviso de confirmación
+
+  ![Confirmación de borrado](images/AvisoBorrar.png)
+
+### Caso 8
+- Confirmar el borrado de una película
+  - Se elimina de la lista
+
+  ![Película borrada](images/PeliBorrada.png)
+
+### Caso 9
+- Utilizar «Borrar todos» y confirmar
+  - Se elimina toda la colección y aparece el mensaje de lista vacía
+
+  ![Borrar todos](images/TodoBorrar.png)
+
+### Caso 10
+- Abrir «Acerca de» desde el menú
+  - Se muestra la información de la aplicación
+
+  ![Menú](images/Menu.png)
+
+  ![Acerca de](images/AcercaDe.png)
 
 ## 7. Créditos y licencias
 
