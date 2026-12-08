@@ -198,7 +198,38 @@ También permite marcarla como vista y/o eliminarla.
 
   ![Acerca de](images/AcercaDe.png)
 
-## 7. Créditos y licencias
+## 7. Matriz de configuraciones
+
+### Caso 1
+- Girar el dispositivo con el formulario rellenado
+  - Se mantienen los datos introducidos en el formulario
+
+### Caso 2
+- Girar el dispositivo con un diálogo abierto
+  - El diálogo sigue mostrándose correctamente
+
+### Caso 3
+- Activar el tema oscuro
+  - La aplicación cambia a su apariencia de tema oscuro
+
+### Caso 4
+- Cambiar el idioma del dispositivo a inglés
+  - Los textos de la aplicación aparecen traducidos al inglés
+
+### Caso 5
+- Aumentar el tamaño de letra del dispositivo
+  - Los textos de la aplicación se adaptan al nuevo tamaño
+
+### Caso 6
+- Cerrar el proceso de la aplicación
+  - La aplicación vuelve a iniciarse correctamente al abrirla de nuevo
+
+## 8. Problemas conocidos
+
+- Interfaz escasa
+- Al añadir una película en un idioma y luego cambiar el idioma, algunos datos se quedan en el idioma original en vez de traducirse
+
+## 9. Créditos y licencias
 
 Aplicación desarrollada por Farah, Adrián y Daniel como parte de la práctica de la unidad 2 de Programación Multimedia y Dispositivos Móviles
 
