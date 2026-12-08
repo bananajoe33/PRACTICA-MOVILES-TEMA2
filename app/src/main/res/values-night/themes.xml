@@ -1,7 +1,31 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+<resources>
+
     <style name="Base.Theme.FAD" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+
+        <!-- Color principal -->
+        <item name="colorPrimary">#BB86FF</item>
+        <item name="colorOnPrimary">#240044</item>
+
+        <!-- Color secundario -->
+        <item name="colorSecondary">#D18AFF</item>
+        <item name="colorOnSecondary">#30004D</item>
+
+        <!-- Fondo -->
+        <item name="android:colorBackground">#0B0612</item>
+        <item name="colorOnBackground">#F5EBFF</item>
+
+        <!-- Superficies y tarjetas -->
+        <item name="colorSurface">#1B1028</item>
+        <item name="colorOnSurface">#F5EBFF</item>
+
+        <!-- Variantes de superficie -->
+        <item name="colorSurfaceVariant">#392451</item>
+        <item name="colorOnSurfaceVariant">#E2C7FF</item>
+
+        <!-- Colores del sistema -->
+        <item name="android:statusBarColor">#0B0612</item>
+        <item name="android:navigationBarColor">#0B0612</item>
+
     </style>
+
 </resources>

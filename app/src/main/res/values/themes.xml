@@ -1,9 +1,38 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+<resources>
+
     <style name="Base.Theme.FAD" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+        <!-- Morado principal -->
+        <item name="colorPrimary">#6200EA</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <!-- Morado secundario -->
+        <item name="colorSecondary">#9C27FF</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <!-- Fondo blanco -->
+        <item name="android:colorBackground">#FFFFFF</item>
+
+        <!-- Tarjetas moradas -->
+        <item name="colorSurface">#D1B3FF</item>
+        <item name="colorOnSurface">#240047</item>
+
+        <!-- Variantes -->
+        <item name="colorSurfaceVariant">#C49AFF</item>
+        <item name="colorOnSurfaceVariant">#39006B</item>
+
+        <!-- Bordes -->
+        <item name="colorOutline">#9565C7</item>
+
+        <!-- Barra de estado -->
+        <item name="android:statusBarColor">#6200EA</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Barra de navegación -->
+        <item name="android:navigationBarColor">#FFFFFF</item>
+
     </style>
 
     <style name="Theme.FAD" parent="Base.Theme.FAD" />
+
 </resources>
