@@ -134,6 +134,8 @@ También permite marcarla como vista y/o eliminarla.
 | `res/values-night/themes.xml` | Tema oscuro |
 
 ## 6. Pruebas realizadas
+
+### AVISO: Los colores presentados en las imágenes son ligeramente diferentes a los que se ven en la aplicación debido a que los retocamos un poco en el último momento
 ### Caso 1
 - Abrir la aplicación
   - Se muestran las tres películas iniciales
