@@ -1,35 +1,35 @@
 <resources>
 
-    <style name="Base.Theme.FAD" parent="Theme.Material3.DayNight.NoActionBar">
+    <style name="Base.Theme.FAD" parent="Theme.Material3.DayNight">
 
         <!-- Morado principal -->
-        <item name="colorPrimary">#6200EA</item>
-        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimary">@color/morado_principal</item>
+        <item name="colorOnPrimary">@color/white</item>
 
         <!-- Morado secundario -->
-        <item name="colorSecondary">#9C27FF</item>
-        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondary">@color/morado_secundario</item>
+        <item name="colorOnSecondary">@color/white</item>
 
         <!-- Fondo blanco -->
-        <item name="android:colorBackground">#FFFFFF</item>
+        <item name="android:colorBackground">@color/white</item>
 
         <!-- Tarjetas moradas -->
-        <item name="colorSurface">#D1B3FF</item>
-        <item name="colorOnSurface">#240047</item>
+        <item name="colorSurface">@color/lila_tarjeta</item>
+        <item name="colorOnSurface">@color/morado_texto_tarjeta</item>
 
         <!-- Variantes -->
-        <item name="colorSurfaceVariant">#C49AFF</item>
-        <item name="colorOnSurfaceVariant">#39006B</item>
+        <item name="colorSurfaceVariant">@color/lila_variante</item>
+        <item name="colorOnSurfaceVariant">@color/morado_texto_variante</item>
 
         <!-- Bordes -->
-        <item name="colorOutline">#9565C7</item>
+        <item name="colorOutline">@color/morado_borde</item>
 
         <!-- Barra de estado -->
-        <item name="android:statusBarColor">#6200EA</item>
+        <item name="android:statusBarColor">@color/morado_principal</item>
         <item name="android:windowLightStatusBar">false</item>
 
         <!-- Barra de navegación -->
-        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:navigationBarColor">@color/white</item>
 
     </style>
 

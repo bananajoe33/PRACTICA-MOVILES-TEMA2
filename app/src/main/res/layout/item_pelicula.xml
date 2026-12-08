@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<com.google.android.material.card.MaterialCardView
-    xmlns:android="http://schemas.android.com/apk/res/android"
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_margin="8dp"
     app:cardCornerRadius="12dp"
     app:cardElevation="4dp">
@@ -20,8 +20,8 @@
             android:layout_width="80dp"
             android:layout_height="110dp"
             android:scaleType="centerCrop"
-            android:contentDescription="Cartel de la película"
-            android:src="@android:drawable/ic_menu_gallery" />
+            android:contentDescription="@string/cartel_pelicula"
+            android:src="@drawable/ic_pelicula" />
 
         <LinearLayout
             android:layout_width="0dp"
@@ -34,7 +34,7 @@
                 android:id="@+id/titulo_pelicula"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Título de la película"
+                tools:text="Título de la película"
                 android:textSize="18sp"
                 android:textStyle="bold" />
 
@@ -42,7 +42,7 @@
                 android:id="@+id/director_pelicula"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Director"
+                tools:text="Director"
                 android:textSize="14sp"
                 android:layout_marginTop="6dp" />
 

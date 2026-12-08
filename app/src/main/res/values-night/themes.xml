@@ -1,30 +1,30 @@
 <resources>
 
-    <style name="Base.Theme.FAD" parent="Theme.Material3.DayNight.NoActionBar">
+    <style name="Base.Theme.FAD" parent="Theme.Material3.DayNight">
 
         <!-- Color principal -->
-        <item name="colorPrimary">#BB86FF</item>
-        <item name="colorOnPrimary">#240044</item>
+        <item name="colorPrimary">@color/noche_principal</item>
+        <item name="colorOnPrimary">@color/noche_texto_principal</item>
 
         <!-- Color secundario -->
-        <item name="colorSecondary">#D18AFF</item>
-        <item name="colorOnSecondary">#30004D</item>
+        <item name="colorSecondary">@color/noche_secundario</item>
+        <item name="colorOnSecondary">@color/noche_texto_secundario</item>
 
         <!-- Fondo -->
-        <item name="android:colorBackground">#0B0612</item>
-        <item name="colorOnBackground">#F5EBFF</item>
+        <item name="android:colorBackground">@color/noche_fondo</item>
+        <item name="colorOnBackground">@color/noche_texto</item>
 
         <!-- Superficies y tarjetas -->
-        <item name="colorSurface">#1B1028</item>
-        <item name="colorOnSurface">#F5EBFF</item>
+        <item name="colorSurface">@color/noche_tarjeta</item>
+        <item name="colorOnSurface">@color/noche_texto</item>
 
         <!-- Variantes de superficie -->
-        <item name="colorSurfaceVariant">#392451</item>
-        <item name="colorOnSurfaceVariant">#E2C7FF</item>
+        <item name="colorSurfaceVariant">@color/noche_variante</item>
+        <item name="colorOnSurfaceVariant">@color/noche_texto_variante</item>
 
         <!-- Colores del sistema -->
-        <item name="android:statusBarColor">#0B0612</item>
-        <item name="android:navigationBarColor">#0B0612</item>
+        <item name="android:statusBarColor">@color/noche_fondo</item>
+        <item name="android:navigationBarColor">@color/noche_fondo</item>
 
     </style>
 

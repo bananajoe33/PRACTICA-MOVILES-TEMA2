@@ -15,7 +15,7 @@
         android:layout_marginTop="24dp"
         android:contentDescription="@string/cartel_pelicula"
         android:scaleType="centerCrop"
-        android:src="@android:drawable/ic_menu_gallery"
+        android:src="@drawable/ic_pelicula"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />

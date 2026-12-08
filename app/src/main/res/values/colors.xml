@@ -2,4 +2,24 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Tema claro -->
+    <color name="morado_principal">#6200EA</color>
+    <color name="morado_secundario">#9C27FF</color>
+    <color name="lila_tarjeta">#D1B3FF</color>
+    <color name="morado_texto_tarjeta">#240047</color>
+    <color name="lila_variante">#C49AFF</color>
+    <color name="morado_texto_variante">#39006B</color>
+    <color name="morado_borde">#9565C7</color>
+
+    <!-- Tema oscuro -->
+    <color name="noche_principal">#BB86FF</color>
+    <color name="noche_texto_principal">#240044</color>
+    <color name="noche_secundario">#D18AFF</color>
+    <color name="noche_texto_secundario">#30004D</color>
+    <color name="noche_fondo">#0B0612</color>
+    <color name="noche_texto">#F5EBFF</color>
+    <color name="noche_tarjeta">#1B1028</color>
+    <color name="noche_variante">#392451</color>
+    <color name="noche_texto_variante">#E2C7FF</color>
 </resources>
