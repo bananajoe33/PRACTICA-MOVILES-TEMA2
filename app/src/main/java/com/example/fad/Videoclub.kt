@@ -2,9 +2,9 @@ package com.example.fad
 
 object Videoclub {
     val peliculas = mutableListOf(
-        Pelicula(1, "In time", "Andrew Niccol", "Ciencia ficción", "Papel", true),
-        Pelicula(2, "Guardianes de la galaxia", "James Gunn", "Acción", "Electrónico", true),
-        Pelicula(3, "Como entrenar a tu dragón", "Dean DeBlois", "Fantasía", "Papel", false)
+        Pelicula(1, "In time", "Andrew Niccol", "Ciencia ficción", "Buena", true),
+        Pelicula(2, "Guardians of the galaxy", "James Gunn", "Acción", "Excelente", true),
+        Pelicula(3, "How to train your dragon", "Dean DeBlois", "Fantasía", "Buena", false)
     )
     private var ultimoId = peliculas.size
 
