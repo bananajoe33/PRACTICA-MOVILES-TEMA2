@@ -20,5 +20,5 @@
     <string name="confirmar_borrar_todos">¿Seguro que quieres borrar todos?</string>
     <string name="aceptar">Aceptar</string>
     <string name="peliculas_eliminadas">Películas eliminadas</string>
-    <string name="informacion_app">Información</string>
+    <string name="informacion_app">FAD es una app para gestionar peliculas creada por Farah, Adrian y Daniel</string>
 </resources>

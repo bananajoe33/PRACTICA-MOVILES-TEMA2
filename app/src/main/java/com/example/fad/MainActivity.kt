@@ -31,13 +31,11 @@ class MainActivity : AppCompatActivity() {
         configurarBotonAnadir()
     }
 
-    // Crear el menú de opciones
     override fun onCreateOptionsMenu(menu: Menu): Boolean {
         menuInflater.inflate(R.menu.menu_principal, menu)
         return true
     }
 
-    // Gestionar las opciones del menú
     override fun onOptionsItemSelected(item: MenuItem): Boolean {
         return when (item.itemId) {
 
