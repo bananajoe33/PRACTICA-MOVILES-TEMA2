@@ -26,4 +26,11 @@
     <string name="estado_vista">Estado: vista</string>
     <string name="estado_pendiente">Estado: pendiente de ver</string>
     <string name="informacion_app">FAD es una app para gestionar peliculas creada por Farah, Adrian y Daniel</string>
+    <string name="detalle_director">Director: %1$s</string>
+    <string name="detalle_genero">Género: %1$s</string>
+    <string name="detalle_valoracion">Valoración: %1$s</string>
+    <string name="pelicula_marcada_vista">Marcada como vista</string>
+    <string name="borrar_pelicula">Borrar película</string>
+    <string name="confirmar_borrar_pelicula">¿Seguro que quieres borrar \"%1$s\"?</string>
+    <string name="pelicula_borrada">Película borrada</string>
 </resources>

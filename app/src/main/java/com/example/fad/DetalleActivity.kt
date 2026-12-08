@@ -44,10 +44,12 @@ class DetalleActivity : AppCompatActivity() {
 
     private fun mostrar(pelicula: Pelicula) {
         binding.detalleTitulo.text = pelicula.titulo
-        binding.detalleDirector.text = "Director: ${pelicula.director}"
-        binding.detalleGenero.text = "Género: ${pelicula.genero}"
-        binding.detalleValoracion.text = "Valoración: ${pelicula.valoracion}"
-        binding.detalleVisto.text = if (pelicula.visto) getString(R.string.estado_vista) else getString(R.string.estado_pendiente)
+        binding.detalleDirector.text = getString(R.string.detalle_director, pelicula.director)
+        binding.detalleGenero.text = getString(R.string.detalle_genero, pelicula.genero)
+        binding.detalleValoracion.text = getString(R.string.detalle_valoracion, pelicula.valoracion)
+        binding.detalleVisto.text = getString(
+            if (pelicula.visto) R.string.estado_vista else R.string.estado_pendiente
+        )
 
         binding.detalleBotonVisto.isEnabled = !pelicula.visto
     }
@@ -60,19 +62,19 @@ class DetalleActivity : AppCompatActivity() {
         Videoclub.peliculas[posicion] = actualizada
 
         mostrar(actualizada)
-        Toast.makeText(this, "Marcada como vista", Toast.LENGTH_SHORT).show()
+        Toast.makeText(this, R.string.pelicula_marcada_vista, Toast.LENGTH_SHORT).show()
     }
 
     private fun confirmarBorrado(pelicula: Pelicula) {
         AlertDialog.Builder(this)
-            .setTitle("Borrar película")
-            .setMessage("¿Seguro que quieres borrar \"${pelicula.titulo}\"?")
-            .setPositiveButton("Borrar") { _, _ ->
+            .setTitle(R.string.borrar_pelicula)
+            .setMessage(getString(R.string.confirmar_borrar_pelicula, pelicula.titulo))
+            .setPositiveButton(R.string.borrar) { _, _ ->
                 Videoclub.borrar(pelicula.id)
-                Toast.makeText(this, "Película borrada", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this, R.string.pelicula_borrada, Toast.LENGTH_SHORT).show()
                 finish()
             }
-            .setNegativeButton("Cancelar", null)
+            .setNegativeButton(R.string.cancelar, null)
             .show()
     }
 }
