@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">FAD</string>
+    <string name="titulo_formulario">New film</string>
+    <string name="titulo_detalle">Film details</string>
+    <string name="error_obligatorio">Required field</string>
+    <string name="malo">Bad</string>
+    <string name="excelente">Excellent</string>
+    <string name="bueno">Good</string>
+    <string name="pelicula_guardada">Film saved</string>
+    <string name="director">Director</string>
+    <string name="genero">Genre</string>
+    <string name="valoracion">Rating</string>
+    <string name="ya_lo_he_visto">I have already seen it</string>
+    <string name="cancelar">Cancel</string>
+    <string name="guardar">Save</string>
+    <string name="titulo">Title</string>
+    <string name="borrar_todos">Remove all</string>
+    <string name="acerca_de">About us...</string>
+    <string name="lista_vacia">Empty list</string>
+    <string name="confirmar_borrar_todos">Are you sure?</string>
+    <string name="aceptar">Accept</string>
+    <string name="peliculas_eliminadas">Movies removed</string>
+    <string name="marcar_vista">Mark as watched</string>
+    <string name="borrar">Delete</string>
+    <string name="cartel_pelicula">Film poster</string>
+    <string name="estado_vista">Status: watched</string>
+    <string name="estado_pendiente">Status: to watch</string>
+    <string name="informacion_app">FAD is an App to manage movies developed by Farah, Adrian and Daniel</string>
+</resources>

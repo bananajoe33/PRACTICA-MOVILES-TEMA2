@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="generos">
+        <item>Action</item>
+        <item>Comedy</item>
+        <item>Drama</item>
+        <item>Science fiction</item>
+        <item>Fantasy</item>
+        <item>Horror</item>
+    </string-array>
+</resources>

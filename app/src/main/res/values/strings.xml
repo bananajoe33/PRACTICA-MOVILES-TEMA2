@@ -1,17 +1,29 @@
 <resources>
     <string name="app_name">FAD</string>
-    <string name="titulo_formulario">Nuevo libro</string>
-    <string name="titulo_detalle">Detalle del libro</string>
-    <string name="error_obligatorio">Error obligatorio</string>
+    <string name="titulo_formulario">Nueva película</string>
+    <string name="titulo_detalle">Detalle de la película</string>
+    <string name="error_obligatorio">Campo obligatorio</string>
     <string name="malo">Malo</string>
     <string name="excelente">Excelente</string>
     <string name="bueno">Bueno</string>
-    <string name="pelicula_guardada">Pelicula guardada</string>
+    <string name="pelicula_guardada">Película guardada</string>
     <string name="director">Director</string>
-    <string name="genero">Genero</string>
+    <string name="genero">Género</string>
     <string name="valoracion">Valoración</string>
-    <string name="ya_lo_he_visto">Ya lo he visto</string>
+    <string name="ya_lo_he_visto">Ya la he visto</string>
     <string name="cancelar">Cancelar</string>
     <string name="guardar">Guardar</string>
     <string name="titulo">Título</string>
+    <string name="borrar_todos">Borrar todos</string>
+    <string name="acerca_de">Acerca de...</string>
+    <string name="lista_vacia">Lista vacía</string>
+    <string name="confirmar_borrar_todos">¿Seguro que quieres borrar todos?</string>
+    <string name="aceptar">Aceptar</string>
+    <string name="peliculas_eliminadas">Películas eliminadas</string>
+    <string name="marcar_vista">Marcar como vista</string>
+    <string name="borrar">Borrar</string>
+    <string name="cartel_pelicula">Cartel de la película</string>
+    <string name="estado_vista">Estado: vista</string>
+    <string name="estado_pendiente">Estado: pendiente de ver</string>
+    <string name="informacion_app">FAD es una app para gestionar peliculas creada por Farah, Adrian y Daniel</string>
 </resources>

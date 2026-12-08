@@ -3,8 +3,12 @@ package com.example.fad
 
 import android.content.Intent
 import android.os.Bundle
+import android.view.Menu
+import android.view.MenuItem
 import android.view.View
+import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
+import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.example.fad.databinding.ActivityMainBinding
@@ -21,9 +25,32 @@ class MainActivity : AppCompatActivity() {
 
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        setSupportActionBar(binding.toolbar)
 
         configurarRecyclerView()
         configurarBotonAnadir()
+    }
+
+    override fun onCreateOptionsMenu(menu: Menu): Boolean {
+        menuInflater.inflate(R.menu.menu_principal, menu)
+        return true
+    }
+
+    override fun onOptionsItemSelected(item: MenuItem): Boolean {
+        return when (item.itemId) {
+
+            R.id.accion_borrar_todos -> {
+                confirmarBorrarTodos()
+                true
+            }
+
+            R.id.accion_acerca_de -> {
+                mostrarAcercaDe()
+                true
+            }
+
+            else -> super.onOptionsItemSelected(item)
+        }
     }
 
     private fun configurarRecyclerView() {
@@ -50,6 +77,44 @@ class MainActivity : AppCompatActivity() {
             startActivity(intent)
 
         }
+    }
+
+    private fun confirmarBorrarTodos() {
+
+        if (Videoclub.peliculas.isEmpty()) {
+            Toast.makeText(
+                this,
+                getString(R.string.lista_vacia),
+                Toast.LENGTH_SHORT
+            ).show()
+            return
+        }
+
+        AlertDialog.Builder(this)
+            .setTitle(R.string.borrar_todos)
+            .setMessage(R.string.confirmar_borrar_todos)
+            .setPositiveButton(R.string.aceptar) { _, _ ->
+
+                Videoclub.borrarTodos()
+                actualizarLista()
+
+                Toast.makeText(
+                    this,
+                    getString(R.string.peliculas_eliminadas),
+                    Toast.LENGTH_SHORT
+                ).show()
+            }
+            .setNegativeButton(R.string.cancelar, null)
+            .show()
+    }
+
+    private fun mostrarAcercaDe() {
+
+        AlertDialog.Builder(this)
+            .setTitle(R.string.acerca_de)
+            .setMessage(R.string.informacion_app)
+            .setPositiveButton(R.string.aceptar, null)
+            .show()
     }
 
     private fun actualizarLista() {
